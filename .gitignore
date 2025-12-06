@@ -1,0 +1,65 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+*.iml
+
+# Elixir/Phoenix
+_build/
+deps/
+*.beam
+erl_crash.dump
+.elixir_ls/
+.env
+.env.local
+
+# Node (for any JS/TS examples)
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Ruby
+Gemfile.lock
+.ruby-version
+.bundle/
+vendor/
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
